@@ -1,3 +1,4 @@
+import { track } from "@/lib/analytics";
 import type { MomentId, PregnancyWeek, Rich, StoryRuntimeMessages } from "@/i18n/storyTypes";
 import { clock, contractionStats, fill, prenatalWindow, seedContractions, weekCard, type Contraction } from "./pregnancyFormat";
 import {
@@ -37,6 +38,22 @@ import {
  */
 
 const ID_PREFIX = "st-";
+/** What each demo is called in analytics, by the id of its phone. */
+const DEMO_NAMES: Record<string, string> = {
+  app1: "nursing",
+  app2: "nap_prediction",
+  app3: "week_nights",
+  app4: "foods",
+  app5: "family_access",
+  app6: "memories",
+  app7: "pregnancy_week",
+  app8: "prenatal",
+  app9: "contractions",
+};
+/** A chapter counts as seen when it crosses the middle of the screen. */
+const CHAPTER_VIEW_MARGIN = "-50% 0px -50% 0px";
+/** What a visitor does to a demo for it to count as started. */
+const DEMO_START_EVENTS = ["pointerdown", "keydown"];
 const DAYS_PER_WEEK = 7;
 const SECONDS_PER_MINUTE = 60;
 const MS_PER_SECOND = 1000;
@@ -85,6 +102,14 @@ const esc = (s: string) =>
 const icon = (name: string) => `<svg><use href="#${ID_PREFIX}i-${name}"/></svg>`;
 const rich = (r: Rich, values: Record<string, string> = {}) =>
   `<b>${esc(r.b)}</b> ${esc(fill(r.t, values))}`;
+
+/** The demo a chapter holds, else its own id or data-chapter, else its age in days. */
+function chapterName(section: HTMLElement): string {
+  const app = section.querySelector<HTMLElement>(".app[id]");
+  const appId = app?.id.slice(ID_PREFIX.length);
+  if (appId) return DEMO_NAMES[appId] ?? appId;
+  return section.id || section.dataset.chapter || `days_${section.dataset.days ?? "unknown"}`;
+}
 
 export function initStory(
   t: StoryRuntimeMessages,
@@ -141,6 +166,21 @@ export function initStory(
       io.observe(el);
     });
     disposers.push(() => io.disconnect());
+  }
+
+  /* ---- analytics: which chapters a visitor reaches ---- */
+  if ("IntersectionObserver" in window) {
+    const seen = new IntersectionObserver(
+      (entries) =>
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          seen.unobserve(entry.target);
+          track("chapter_view", { chapter: chapterName(entry.target as HTMLElement) });
+        }),
+      { rootMargin: CHAPTER_VIEW_MARGIN },
+    );
+    document.querySelectorAll(".story .chapter, .chapter.final").forEach((el) => seen.observe(el));
+    disposers.push(() => seen.disconnect());
   }
 
   /* ---- age strip + scene parallax ---- */
@@ -223,6 +263,21 @@ export function initStory(
     const tag = mark.lastElementChild as HTMLElement;
     let cur = 0;
     let finished = false;
+    const demo = DEMO_NAMES[appId] ?? appId;
+    let started = false;
+    const start = () => {
+      if (started) return;
+      started = true;
+      track("demo_start", { demo });
+    };
+    DEMO_START_EVENTS.forEach((type) => on(app, type, start, { capture: true, passive: true }));
+    /** Called whenever the tour may have just ended; reports the end once. */
+    let reported = false;
+    const reportEnd = () => {
+      if (!finished || reported) return;
+      reported = true;
+      track("demo_complete", { demo });
+    };
 
     const target = () => {
       if (finished) return null;
@@ -309,12 +364,14 @@ export function initStory(
         if (finished || cur !== n) return;
         if (n + 1 >= steps.length) finished = true;
         else cur = n + 1;
+        reportEnd();
         advance();
       },
       finish(text) {
         if (finished) return;
         if (text) doneText = text;
         finished = true;
+        reportEnd();
         render();
       },
       place,

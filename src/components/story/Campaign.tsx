@@ -135,7 +135,7 @@ export function CampaignLanding({ locale, campaign }: { locale: Locale; campaign
           ))}
 
           {layout.privacy ? (
-            <section className="chapter night">
+            <section className="chapter night" data-chapter="privacy">
               <div className="wrap">
                 <div className="more-head">
                   <div className="eyebrow">{messages.privacy.eyebrow}</div>
@@ -158,7 +158,7 @@ export function CampaignLanding({ locale, campaign }: { locale: Locale; campaign
             </section>
           ) : null}
 
-          <section className="chapter soft">
+          <section className="chapter soft" data-chapter="more">
             <div className="wrap">
               <div className="more-head">
                 <div className="eyebrow">{messages.more.eyebrow}</div>
