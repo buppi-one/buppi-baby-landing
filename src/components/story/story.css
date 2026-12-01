@@ -624,3 +624,27 @@
 /* A quiet text link from one page of the site to another. */
 .story .more-link{margin-top:26px; text-align:center; font-size:16.5px; font-weight:600}
 .story .more-link a{color:var(--accent-text); text-decoration:underline; text-underline-offset:4px}
+
+/* ── App screen recordings (download and features pages) ── */
+.story .av-reel{display:grid; grid-template-columns:minmax(0,300px) minmax(0,440px); justify-content:center; align-items:center; gap:clamp(28px,6vw,80px); margin-top:52px}
+.story .av-phone{background:#17132b; border:1px solid rgba(255,255,255,.16); border-radius:38px; padding:9px; box-shadow:0 26px 60px rgba(66,55,107,.22)}
+.story .av-phone video{display:block; width:100%; height:auto; aspect-ratio:540/1170; border-radius:30px; background:#f6f1ee}
+.story .av-list{margin:0; padding:0; list-style:none; display:grid; gap:12px}
+.story .av-list li{position:relative; display:flex; align-items:flex-start; gap:16px; border:1px solid transparent; border-radius:22px; padding:18px 20px; opacity:.62; transition:opacity .2s ease, background-color .2s ease, border-color .2s ease}
+.story .av-list li:hover{opacity:.9}
+.story .av-list li.on{opacity:1; background:var(--surface); border-color:var(--border); box-shadow:0 10px 28px rgba(66,55,107,.08)}
+.story .av-list button{font:inherit; color:inherit; letter-spacing:inherit; text-align:left; background:none; border:0; padding:0; cursor:pointer}
+.story .av-list button::after{content:""; position:absolute; inset:0; border-radius:22px}
+.story .av-step{flex-shrink:0; width:34px; height:34px; border-radius:50%; display:grid; place-items:center; font-family:var(--font-quicksand),sans-serif; font-weight:700; font-size:15px; background:var(--cr-lilac); color:var(--accent-text)}
+.story .av-list li.on .av-step{background:var(--cr-btn); color:#fff}
+.story .av-text{flex:1; min-width:0}
+.story .av-list h3{font-size:21px; line-height:1.25}
+.story .av-list p{margin-top:5px; font-size:16px; color:var(--fg2)}
+.story .av-bar{display:block; height:4px; margin-top:14px; border-radius:999px; background:var(--border); overflow:hidden; visibility:hidden}
+.story .av-list li.on .av-bar{visibility:visible}
+.story .av-bar span{display:block; height:100%; background:var(--cr-btn); transform:scaleX(0); transform-origin:left; transition:transform .25s linear}
+@media (max-width:760px){
+  .story .av-reel{grid-template-columns:minmax(0,1fr); gap:28px; margin-top:36px}
+  .story .av-phone{width:min(100%,270px); margin-inline:auto}
+  .story .av-list li{padding:14px 16px}
+}

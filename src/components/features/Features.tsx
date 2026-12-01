@@ -1,3 +1,4 @@
+import { AppVideos } from "@/components/app-videos/AppVideos";
 import { Footer } from "@/components/Footer";
 import { Nav } from "@/components/Nav";
 import { StoreButtons } from "@/components/StoreButtons";
@@ -158,6 +159,8 @@ export function FeaturesLanding({ locale }: { locale: Locale }) {
               <p className="ft-updated">{m.hero.updated}</p>
             </div>
           </header>
+
+          <AppVideos locale={locale} tone="day" />
 
           {m.groups.map((group, i) => (
             <section className={`chapter ${i % 2 === 0 ? "soft" : "day"} ft-group`} id={group.id} key={group.id}>

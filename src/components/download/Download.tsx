@@ -1,3 +1,4 @@
+import { AppVideos } from "@/components/app-videos/AppVideos";
 import { Footer } from "@/components/Footer";
 import { Nav } from "@/components/Nav";
 import { StoreButtons } from "@/components/StoreButtons";
@@ -67,6 +68,8 @@ export function DownloadLanding({ locale }: { locale: Locale }) {
               </div>
             </div>
           </header>
+
+          <AppVideos locale={locale} tone="day" />
 
           <section className="chapter soft">
             <div className="wrap">
