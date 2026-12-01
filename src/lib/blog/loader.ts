@@ -193,7 +193,13 @@ export function getAllArticles(): Article[] {
 export function getArticlesByLocale(locale: Locale): Article[] {
   return getAllArticles()
     .filter((a) => a.locale === locale)
-    .sort((a, b) => b.frontmatter.publishedAt.localeCompare(a.frontmatter.publishedAt));
+    .sort(
+      (a, b) =>
+        b.frontmatter.publishedAt.localeCompare(a.frontmatter.publishedAt) ||
+        // Same-day posts (e.g. a week-by-week series) read in their natural order:
+        // numeric-aware so "gestacao-4-semanas" comes before "gestacao-10-semanas".
+        a.id.localeCompare(b.id, "en", { numeric: true }),
+    );
 }
 
 export function getArticle(locale: Locale, slug: string): Article | undefined {
