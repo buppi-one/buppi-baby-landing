@@ -6,6 +6,8 @@ import {
   type Locale,
 } from "@/i18n";
 import { CREATORS_PATH, getCreatorsMessages } from "@/i18n/creators";
+import { DOWNLOAD_PATH, getDownloadMessages } from "@/i18n/download";
+import { FEATURES_URLS, getFeaturesMessages } from "@/i18n/features";
 
 /**
  * `alternates` maps each locale to the equivalent path of the current page.
@@ -88,9 +90,25 @@ export function Footer({
               <li>
                 <a
                   className="hover:text-[var(--color-primary-dark)] dark:hover:text-[var(--color-primary)] transition-colors"
+                  href={FEATURES_URLS[locale]}
+                >
+                  {getFeaturesMessages(locale).footerLink}
+                </a>
+              </li>
+              <li>
+                <a
+                  className="hover:text-[var(--color-primary-dark)] dark:hover:text-[var(--color-primary)] transition-colors"
                   href={localePath(locale, CREATORS_PATH)}
                 >
                   {getCreatorsMessages(locale).footerLink}
+                </a>
+              </li>
+              <li>
+                <a
+                  className="hover:text-[var(--color-primary-dark)] dark:hover:text-[var(--color-primary)] transition-colors"
+                  href={localePath(locale, DOWNLOAD_PATH)}
+                >
+                  {getDownloadMessages(locale).footerLink}
                 </a>
               </li>
             </ul>

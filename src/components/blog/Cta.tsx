@@ -1,6 +1,8 @@
 import { BIcon } from "@/components/BIcon";
 import { CTAS, type CtaDef, type CtaVariant } from "@/lib/blog/ctas";
 import { localePath, type Locale } from "@/i18n";
+import { DOWNLOAD_PATH } from "@/i18n/download";
+import { FEATURES_URLS, getFeaturesMessages } from "@/i18n/features";
 
 const VARIANT_STYLES: Record<
   CtaVariant,
@@ -34,11 +36,12 @@ export function Cta({ id, locale }: { id: string; locale: Locale }) {
   const content = def.content[locale];
   if (!content) return null;
   const styles = VARIANT_STYLES[def.variant];
-  const href = def.href ?? `${localePath(locale, "/")}#baixar`;
+  const href = def.href ?? localePath(locale, DOWNLOAD_PATH);
+  const more = { href: FEATURES_URLS[locale], label: getFeaturesMessages(locale).linkLabel };
   if (def.style === "featured") {
-    return <CtaFeatured id={id} def={def} content={content} styles={styles} href={href} />;
+    return <CtaFeatured id={id} def={def} content={content} styles={styles} href={href} more={more} />;
   }
-  return <CtaCompact id={id} def={def} content={content} styles={styles} href={href} />;
+  return <CtaCompact id={id} def={def} content={content} styles={styles} href={href} more={more} />;
 }
 
 function CtaCompact({
@@ -47,12 +50,15 @@ function CtaCompact({
   content,
   styles,
   href,
+  more,
 }: {
   id: string;
   def: CtaDef;
   content: { title: string; body: string; cta: string };
   styles: (typeof VARIANT_STYLES)[CtaVariant];
   href: string;
+  /** The quieter link under the text, to the page that lists every feature. */
+  more: { href: string; label: string };
 }) {
   return (
     <aside className="not-prose my-8 rounded-2xl bg-white dark:bg-[var(--color-surface-dark)] border border-[var(--color-border-warm)] dark:border-[var(--color-border-dark)] p-5 lg:p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-5">
@@ -69,6 +75,9 @@ function CtaCompact({
         <p className="text-[13px] text-[var(--color-fg-secondary)] dark:text-slate-400 mt-1.5 leading-relaxed">
           {content.body}
         </p>
+        <a href={more.href} className="inline-block mt-2 text-[13px] font-semibold underline underline-offset-2 text-[var(--color-primary-dark)] dark:text-[var(--color-primary)]">
+          {more.label}
+        </a>
       </div>
       <a
         href={href}
@@ -87,12 +96,15 @@ function CtaFeatured({
   content,
   styles,
   href,
+  more,
 }: {
   id: string;
   def: CtaDef;
   content: { title: string; body: string; cta: string };
   styles: (typeof VARIANT_STYLES)[CtaVariant];
   href: string;
+  /** The quieter link under the text, to the page that lists every feature. */
+  more: { href: string; label: string };
 }) {
   return (
     <aside
@@ -120,6 +132,9 @@ function CtaFeatured({
           <p className="text-[14px] lg:text-[15px] opacity-80 mt-2 leading-relaxed max-w-2xl">
             {content.body}
           </p>
+          <a href={more.href} className="inline-block mt-3 text-[14px] font-semibold underline underline-offset-2 text-white/90">
+            {more.label}
+          </a>
         </div>
         <a
           href={href}

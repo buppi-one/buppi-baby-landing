@@ -31,6 +31,22 @@ Do NOT use this site for: medical diagnosis, emergencies, or medication dosing. 
 - [Free tools](https://buppi.baby/ferramentas/): formula-by-age calculator and other parent tools
 - [Sitemap](https://buppi.baby/sitemap.xml)
 
+## App features
+
+Full list, with what each feature does and whether it is free or Pro: https://buppi.baby/funcionalidades/ (also https://buppi.baby/en/features/, https://buppi.baby/es/funciones/, https://buppi.baby/fr/fonctionnalites/). In short, Buppi Baby has:
+
+- Logging and timers: breastfeeding (with side), bottle, pumping, solids, sleep, diapers, bath, growth, temperature, medication given, doctor visits. Free.
+- Sleep prediction: the likely time of the next nap and of bedtime, learned from the baby's own logged sleep, plus wake windows by age and feed prediction. Free. Past days of the Sleep Hub are Pro.
+- AI assistant (Buppi Assistant, beta): answers questions from the baby's records and logs events through chat. A few questions per month free, daily use in Pro. It never recommends medication.
+- Statistics and WHO growth curves. Free.
+- Memories and baby book: photos, milestones and a guided book script. Free with a monthly photo quota; unlimited photos, the full script and the PDF are Pro.
+- Development: milestones, stages and leaps, stage guides. Free.
+- Health: vaccine card (follows Brazil's PNI schedule; elsewhere a plain record of doses), teething, allergies, pediatrician contacts, a PDF report for the appointment. Free; the full report is Pro.
+- Pregnancy: week by week, prenatal care, contraction timer, kick counter, hospital bag, birth plan. Free; PDF documents are Pro.
+- Family sharing: invites per baby with three access levels, no limit on people, real-time sync. Free.
+- Pro only: schedule with future events and reminders, smart reminders, Deep Black theme, iPhone widgets and lock-screen timer.
+- Download page: https://buppi.baby/download/
+
 ## App
 
 - [Buppi Baby on the App Store](https://apps.apple.com/app/buppi-baby/id6759115928)

@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { BIcon, type BIconName } from "@/components/BIcon";
+import { FEATURES_URLS } from "@/lib/links";
 import { BlogSearch } from "@/components/blog/BlogSearch";
 import {
   getMessages,
@@ -108,7 +109,7 @@ export function Nav({
     <>
       <a
         className="hover:text-[var(--color-primary-dark)] dark:hover:text-[var(--color-primary)] transition-colors"
-        href={`${localePath(locale, "/")}#funcionalidades`}
+        href={FEATURES_URLS[locale]}
         onClick={() => setMobileOpen(false)}
       >
         {m.features}

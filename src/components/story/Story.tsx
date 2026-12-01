@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { FEATURES_URLS, getFeaturesMessages } from "@/i18n/features";
 import path from "node:path";
 import localFont from "next/font/local";
 import { Fragment, type CSSProperties, type ReactNode } from "react";
@@ -1125,6 +1126,9 @@ export function StoryClosing({
               <span key={note}>✓ {note}</span>
             ))}
           </div>
+          <p className="more-link">
+            <a href={FEATURES_URLS[locale]}>{getFeaturesMessages(locale).linkLabel} →</a>
+          </p>
           <p className="disclaimer">{closing.disclaimer}</p>
         </div>
       </section>

@@ -3,9 +3,10 @@ import { CATEGORIES } from "@/lib/blog/categories";
 import { getAllArticles, getArticlesByLocale } from "@/lib/blog/loader";
 import { TOOLS, toolPaths } from "@/lib/tools/registry";
 import { LOCALES, DEFAULT_LOCALE, localePath, type Locale } from "@/i18n";
+import { FEATURES_URLS } from "@/lib/links";
 
 const BASE_URL = "https://buppi.baby";
-const STATIC_PATHS = ["/", "/about", "/privacy", "/terms", "/support", "/delete-account", "/blog", "/ferramentas", "/gestacao", "/sono", "/memorias", "/creators"];
+const STATIC_PATHS = ["/", "/about", "/privacy", "/terms", "/support", "/delete-account", "/blog", "/ferramentas", "/gestacao", "/sono", "/memorias", "/creators", "/download"];
 
 export const dynamic = "force-static";
 
@@ -27,6 +28,18 @@ function staticEntries(): Entry[] {
       };
     }),
   );
+}
+
+/** The features page has a different address in each language. */
+function featuresEntries(): Entry[] {
+  const languages: Record<string, string> = Object.fromEntries(
+    LOCALES.map((l) => [l, `${BASE_URL}${FEATURES_URLS[l]}`]),
+  );
+  languages["x-default"] = `${BASE_URL}${FEATURES_URLS[DEFAULT_LOCALE]}`;
+  return LOCALES.map((locale) => ({
+    url: `${BASE_URL}${FEATURES_URLS[locale]}`,
+    alternates: { languages },
+  }));
 }
 
 function categoryEntries(): Entry[] {
@@ -100,6 +113,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // and teach crawlers to distrust the field.
   return [
     ...staticEntries(),
+    ...featuresEntries(),
     ...categoryEntries(),
     ...toolEntries(),
     ...articleEntries(),
