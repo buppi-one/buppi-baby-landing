@@ -8,9 +8,11 @@ name: Instagram daily
 #
 # Pause: disable this workflow in the GitHub Actions tab (or comment `schedule`).
 
+# PAUSED 2026-12-08 at the owner's request: the daily schedule is commented out,
+# so nothing is posted automatically. To resume, uncomment the two lines below.
 on:
-  schedule:
-    - cron: "0 13 * * *" # 13:00 UTC = 10:00 America/Sao_Paulo
+  # schedule:
+  #   - cron: "0 13 * * *" # 13:00 UTC = 10:00 America/Sao_Paulo
   workflow_dispatch: # lets you run it on demand from the Actions tab
 
 permissions:
