@@ -1,6 +1,12 @@
 User-agent: *
 Allow: /
 
+# Google Search: the index.md mirrors are for AI agents, not for the search
+# index. Keeping Googlebot off them saves crawl budget for the HTML pages.
+User-agent: Googlebot
+Allow: /
+Disallow: /*.md$
+
 # AI answer engines and assistants — welcome (they cite and link back)
 User-agent: GPTBot
 Allow: /

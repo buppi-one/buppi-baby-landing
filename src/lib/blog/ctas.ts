@@ -254,6 +254,33 @@ export const CTAS = {
     },
   },
 
+  "feeds-formula-table": {
+    icon: "bottle",
+    variant: "primary",
+    content: {
+      "pt-BR": {
+        title: "Quantos ml o seu bebê tomou hoje?",
+        body: "Registre cada mamadeira com 1 toque e veja a média do dia e da semana, pra comparar com a tabela sem fazer conta.",
+        cta: "Baixar grátis",
+      },
+      en: {
+        title: "How many ml did your baby drink today?",
+        body: "Log each bottle in one tap and see the daily and weekly averages, so you can compare with the chart without doing the math.",
+        cta: "Get Buppi free",
+      },
+      es: {
+        title: "¿Cuántos ml tomó tu bebé hoy?",
+        body: "Registra cada biberón con 1 toque y ve el promedio del día y de la semana, para comparar con la tabla sin hacer cuentas.",
+        cta: "Descargar gratis",
+      },
+      fr: {
+        title: "Combien de ml votre bébé a-t-il bus aujourd'hui ?",
+        body: "Enregistrez chaque biberon en un toucher et voyez la moyenne du jour et de la semaine, pour comparer avec le tableau sans calcul.",
+        cta: "Télécharger gratuitement",
+      },
+    },
+  },
+
   // ── Diaper ──────────────────────────────────────────────────
   "diaper-onetap": {
     icon: "diaper",
