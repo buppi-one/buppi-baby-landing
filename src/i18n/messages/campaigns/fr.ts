@@ -8,7 +8,7 @@ export const campaignsFr: CampaignMessages = {
     cta: "Voir tout ce que fait Buppi",
     items: {
       pregnancy: { title: "Grossesse semaine après semaine", sub: "Taille du bébé, suivi prénatal et contractions." },
-      logging: { title: "Noter en un geste", sub: "Tétées, couches et sommeil, d’une seule main." },
+      logging: { title: "Noter en quelques gestes", sub: "Tétées, couches et sommeil, d’une seule main." },
       sleep: { title: "Prévision de sieste", sub: "D’après le rythme de votre bébé, avec l’explication." },
       food: { title: "Diversification alimentaire", sub: "Le suivi des allergènes se remplit tout seul." },
       health: { title: "Santé et consultations", sub: "Vaccins, croissance et les points à voir avec le pédiatre." },

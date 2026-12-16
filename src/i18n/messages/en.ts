@@ -78,7 +78,7 @@ export const en: Messages = {
     title: "About Buppi Baby",
     updated: "Updated September 2026",
     intro:
-      "Buppi Baby is a free iOS and Android app that helps parents and caregivers track a baby's routine — sleep, breastfeeding, bottles, diapers, health, growth and milestones — with one-tap logging, synced across everyone caring for the same child.",
+      "Buppi Baby is a free iOS and Android app that helps parents and caregivers track a baby's routine — sleep, breastfeeding, bottles, diapers, health, growth and milestones — with logging in a few taps, synced across everyone caring for the same child.",
     sections: [
       {
         heading: "What we do",

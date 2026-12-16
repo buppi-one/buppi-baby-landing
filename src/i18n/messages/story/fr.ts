@@ -7,7 +7,7 @@ export const storyFr: StoryMessages = {
     titleBefore: "Neuf mois d’attente, une année qui file. Buppi ",
     titleHighlight: "s’en souvient pour vous",
     titleAfter: ".",
-    lead: "Pendant la grossesse, la taille de bébé chaque semaine, le suivi prénatal et les contractions. Ensuite, tétées, siestes, vaccins et le premier éclat de rire. Vous notez d’un geste, vous partagez avec ceux qui s’occupent de bébé avec vous, et Buppi garde tout au même endroit.",
+    lead: "Pendant la grossesse, la taille de bébé chaque semaine, le suivi prénatal et les contractions. Ensuite, tétées, siestes, vaccins et le premier éclat de rire. Vous notez en quelques gestes, vous partagez avec ceux qui s’occupent de bébé avec vous, et Buppi garde tout au même endroit.",
     notes: ["Gratuit pour toujours", "Sans publicité", "Conçu au Brésil"],
     scrollHint: "↓ Faites défiler la page et utilisez l’appli avec la famille d’Helena, de la grossesse à son premier anniversaire",
     imageAlt: "La mère, le père et bébé Helena sur le canapé, avec les photos de la première année accrochées au mur",
@@ -83,7 +83,7 @@ export const storyFr: StoryMessages = {
       ageSub: "les jours se confondent",
       title: "Quel sein en dernier ? Il y a combien de temps ?",
       pain: "Vous avez dormi trois heures, en morceaux. La tête ne retient plus rien, et toutes les questions du pédiatre commencent par « combien de fois par jour… ».",
-      lead: "Un geste suffit pour noter. Buppi garde le côté, l’heure et la durée, et vous les montre quand vous en avez besoin.",
+      lead: "Quelques gestes suffisent pour noter. Buppi garde le côté, l’heure et la durée, et vous les montre quand vous en avez besoin.",
       tryText: "Touchez le + et notez une tétée",
       sceneAlt: "Une mère allaite sa fille nouveau-née en pleine nuit, à la lueur de la lampe de chevet",
       guide: {
@@ -259,13 +259,13 @@ export const storyFr: StoryMessages = {
       ],
       tagSwitch: "Changez de côté",
       done: "Tétée gardée, avec le côté et la durée. Dans l’appli, c’est pareil, d’une seule main.",
-      doneQuick: "Noté d’un geste, déjà dans le journal avec la bonne heure.",
+      doneQuick: "Noté en quelques gestes, déjà dans le journal avec la bonne heure.",
       hintTimer: {
         b: "Le chronomètre tourne.",
         t: "Touchez Droit pour changer de côté : chaque sein garde son propre temps. Ensuite, Terminer.",
       },
       hintQuick: {
-        b: "Voilà, un seul geste.",
+        b: "Voilà, en quelques gestes.",
         t: "C’est déjà dans le journal, à la bonne heure. Ceux qui s’occupent d’elle avec vous le voient aussitôt.",
       },
       hintSaved: {

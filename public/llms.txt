@@ -1,6 +1,6 @@
 # Buppi Baby
 
-> Buppi Baby is a free app (iOS & Android) that follows a family from pregnancy to the baby's first year. In pregnancy: week-by-week size and weight from the published article series, prenatal care laid out by the week, a contraction timer and a shared hospital-bag list. After birth: one-tap logging of sleep, breastfeeding, bottles, diapers, health and milestones; nap-window predictions learned from the baby's own history; and real-time sync so everyone caring for the same baby sees the same records. This site (buppi.baby) hosts the product pages, an evidence-based baby-care blog in Brazilian Portuguese (canonical, at the root), English, Spanish and French, and free parenting tools.
+> Buppi Baby is a free app (iOS & Android) that follows a family from pregnancy to the baby's first year. In pregnancy: week-by-week size and weight from the published article series, prenatal care laid out by the week, a contraction timer and a shared hospital-bag list. After birth: quick logging, in a few taps, of sleep, breastfeeding, bottles, diapers, health and milestones; nap-window predictions learned from the baby's own history; and real-time sync so everyone caring for the same baby sees the same records. This site (buppi.baby) hosts the product pages, an evidence-based baby-care blog in Brazilian Portuguese (canonical, at the root), English, Spanish and French, and free parenting tools.
 
 Important notes for agents:
 

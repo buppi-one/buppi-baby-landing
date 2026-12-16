@@ -172,10 +172,10 @@ function BottomCTA({ locale }: { locale: Locale }) {
     fr: "Appliquez ce que vous avez lu à la routine de bébé.",
   }[locale];
   const sub = {
-    "pt-BR": "Registre sono, mama e fralda em 1 toque. O Buppi aprende o ritmo do bebê e te ajuda a aplicar o que você está aprendendo.",
-    en: "Log sleep, feeds and diapers in 1 tap. Buppi learns your baby's rhythm and helps you apply what you're learning.",
-    es: "Registra sueño, tomas y pañales en 1 toque. Buppi aprende el ritmo del bebé y te ayuda a aplicar lo que aprendes.",
-    fr: "Enregistrez sommeil, tétées et couches en 1 toucher. Buppi apprend le rythme de bébé et vous aide à appliquer ce que vous apprenez.",
+    "pt-BR": "Registre sono, mama e fralda em poucos toques. O Buppi aprende o ritmo do bebê e te ajuda a aplicar o que você está aprendendo.",
+    en: "Log sleep, feeds and diapers in a few taps. Buppi learns your baby's rhythm and helps you apply what you're learning.",
+    es: "Registra sueño, tomas y pañales en pocos toques. Buppi aprende el ritmo del bebé y te ayuda a aplicar lo que aprendes.",
+    fr: "Enregistrez sommeil, tétées et couches en quelques gestes. Buppi apprend le rythme de bébé et vous aide à appliquer ce que vous apprenez.",
   }[locale];
   const tag = {
     "pt-BR": "DO ARTIGO PRA PRÁTICA",

@@ -78,7 +78,7 @@ export const es: Messages = {
     title: "Acerca de Buppi Baby",
     updated: "Actualizado en septiembre de 2026",
     intro:
-      "Buppi Baby es una aplicación gratuita para iOS y Android que ayuda a madres, padres y cuidadores a acompañar la rutina del bebé — sueño, lactancia, biberones, pañales, salud, crecimiento e hitos — con registros de un toque, sincronizados entre todas las personas que cuidan al mismo niño.",
+      "Buppi Baby es una aplicación gratuita para iOS y Android que ayuda a madres, padres y cuidadores a acompañar la rutina del bebé — sueño, lactancia, biberones, pañales, salud, crecimiento e hitos — con registros en pocos toques, sincronizados entre todas las personas que cuidan al mismo niño.",
     sections: [
       {
         heading: "Qué hacemos",

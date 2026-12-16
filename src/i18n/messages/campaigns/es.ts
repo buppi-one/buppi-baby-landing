@@ -8,7 +8,7 @@ export const campaignsEs: CampaignMessages = {
     cta: "Ver todo lo que hace Buppi",
     items: {
       pregnancy: { title: "Embarazo semana a semana", sub: "Tamaño del bebé, control prenatal y contracciones." },
-      logging: { title: "Registro en un toque", sub: "Tomas, pañales y sueño, con una sola mano." },
+      logging: { title: "Registro en pocos toques", sub: "Tomas, pañales y sueño, con una sola mano." },
       sleep: { title: "Predicción de siesta", sub: "Según la rutina de tu bebé, con el motivo a la vista." },
       food: { title: "Alimentación complementaria", sub: "El control de alérgenos se arma solo." },
       health: { title: "Salud y consultas", sub: "Vacunas, crecimiento y los temas para el pediatra." },

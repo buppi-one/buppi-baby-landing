@@ -7,7 +7,7 @@ export const storyEn: StoryMessages = {
     titleBefore: "Nine months of waiting, a year that flies. Buppi ",
     titleHighlight: "remembers for you",
     titleAfter: ".",
-    lead: "During pregnancy, your baby's size each week, prenatal care and contractions. Then feeds, naps, vaccines and the first laugh. You log it in one tap, share it with whoever cares alongside you, and Buppi keeps it all in one place.",
+    lead: "During pregnancy, your baby's size each week, prenatal care and contractions. Then feeds, naps, vaccines and the first laugh. You log it in a few taps, share it with whoever cares alongside you, and Buppi keeps it all in one place.",
     notes: ["Free forever", "No ads", "Made in Brazil"],
     scrollHint: "↓ Scroll down and use the app with Helena's family, from pregnancy to her first birthday",
     imageAlt: "Mom, dad and baby Helena on the couch, with photos of her first year hanging on the wall",
@@ -83,7 +83,7 @@ export const storyEn: StoryMessages = {
       ageSub: "the days blur into one",
       title: "Which side was last? How long ago?",
       pain: "You slept three hours, in pieces. Your head can't hold anything anymore, and every question the pediatrician asks starts with “how many times a day…”.",
-      lead: "One tap logs it. Buppi keeps the side, the time and the duration, and shows them when you need them.",
+      lead: "A few taps and it's logged. Buppi keeps the side, the time and the duration, and shows them when you need them.",
       tryText: "Tap + and log a feed",
       sceneAlt: "Mom nursing her newborn in the middle of the night, by the light of a bedside lamp",
       guide: {
@@ -259,13 +259,13 @@ export const storyEn: StoryMessages = {
       ],
       tagSwitch: "Switch sides",
       done: "Feed saved, with side and duration. That's how it works in the app, one-handed.",
-      doneQuick: "Logged in one tap, already in the diary with the right time.",
+      doneQuick: "Logged in a few taps, already in the diary with the right time.",
       hintTimer: {
         b: "The timer is running.",
         t: "Tap Right to switch sides: each breast keeps its own time. Then tap Finish.",
       },
       hintQuick: {
-        b: "Done, one tap.",
+        b: "Done, in a few taps.",
         t: "It's already in the diary, with the right time. Whoever cares for her with you sees it right away.",
       },
       hintSaved: {

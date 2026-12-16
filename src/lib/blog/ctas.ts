@@ -233,22 +233,22 @@ export const CTAS = {
     content: {
       "pt-BR": {
         title: "Volume e horário no automático",
-        body: "Mamadeira, fórmula, leite ordenhado — registre o volume com 1 toque e veja a média do dia/semana sem planilha.",
+        body: "Mamadeira, fórmula, leite ordenhado — registre o volume em poucos toques e veja a média do dia/semana sem planilha.",
         cta: "Baixar app",
       },
       en: {
         title: "Bottle volumes, on autopilot",
-        body: "Formula or expressed milk — log the volume in one tap and see daily/weekly averages without a spreadsheet.",
+        body: "Formula or expressed milk — log the volume in a few taps and see daily/weekly averages without a spreadsheet.",
         cta: "Get the app",
       },
       es: {
         title: "Volumen y horario en automático",
-        body: "Biberón, fórmula, leche extraída — registra el volumen con 1 toque y ve el promedio diario/semanal sin planilla.",
+        body: "Biberón, fórmula, leche extraída — registra el volumen en pocos toques y ve el promedio diario/semanal sin planilla.",
         cta: "Descargar app",
       },
       fr: {
         title: "Volumes de biberons en automatique",
-        body: "Lait infantile ou tiré — enregistrez le volume en un toucher et voyez la moyenne quotidienne/hebdo sans tableur.",
+        body: "Lait infantile ou tiré — enregistrez le volume en quelques gestes et voyez la moyenne quotidienne/hebdo sans tableur.",
         cta: "Télécharger l'app",
       },
     },
@@ -260,22 +260,22 @@ export const CTAS = {
     content: {
       "pt-BR": {
         title: "Quantos ml o seu bebê tomou hoje?",
-        body: "Registre cada mamadeira com 1 toque e veja a média do dia e da semana, pra comparar com a tabela sem fazer conta.",
+        body: "Registre cada mamadeira em poucos toques e veja a média do dia e da semana, pra comparar com a tabela sem fazer conta.",
         cta: "Baixar grátis",
       },
       en: {
         title: "How many ml did your baby drink today?",
-        body: "Log each bottle in one tap and see the daily and weekly averages, so you can compare with the chart without doing the math.",
+        body: "Log each bottle in a few taps and see the daily and weekly averages, so you can compare with the chart without doing the math.",
         cta: "Get Buppi free",
       },
       es: {
         title: "¿Cuántos ml tomó tu bebé hoy?",
-        body: "Registra cada biberón con 1 toque y ve el promedio del día y de la semana, para comparar con la tabla sin hacer cuentas.",
+        body: "Registra cada biberón en pocos toques y ve el promedio del día y de la semana, para comparar con la tabla sin hacer cuentas.",
         cta: "Descargar gratis",
       },
       fr: {
         title: "Combien de ml votre bébé a-t-il bus aujourd'hui ?",
-        body: "Enregistrez chaque biberon en un toucher et voyez la moyenne du jour et de la semaine, pour comparer avec le tableau sans calcul.",
+        body: "Enregistrez chaque biberon en quelques gestes et voyez la moyenne du jour et de la semaine, pour comparer avec le tableau sans calcul.",
         cta: "Télécharger gratuitement",
       },
     },
@@ -287,23 +287,23 @@ export const CTAS = {
     variant: "accent",
     content: {
       "pt-BR": {
-        title: "Uma fralda, um toque",
-        body: "Xixi, cocô, mista — 2 segundos do desbloqueio até feito. E você vê quantas trocas foram feitas hoje, sempre.",
+        title: "Cada fralda em poucos toques",
+        body: "Xixi, cocô ou mista, anotada na hora da troca. E você vê quantas trocas foram feitas hoje, sempre.",
         cta: "Baixar grátis",
       },
       en: {
-        title: "One diaper, one tap",
-        body: "Pee, poo, mixed — 2 seconds from unlock to logged. And the day's count is always one glance away.",
+        title: "Every diaper in a few taps",
+        body: "Pee, poo or mixed, logged right at the change. And the day's count is always one glance away.",
         cta: "Get Buppi free",
       },
       es: {
-        title: "Un pañal, un toque",
-        body: "Pipí, caca, mixta — 2 segundos del desbloqueo a registrado. Y el conteo del día está siempre a la vista.",
+        title: "Cada pañal en pocos toques",
+        body: "Pipí, caca o mixto, anotado en el momento del cambio. Y el conteo del día está siempre a la vista.",
         cta: "Descargar gratis",
       },
       fr: {
-        title: "Une couche, un toucher",
-        body: "Pipi, caca, mixte — 2 secondes entre déverrouillage et enregistré. Et le compte du jour est toujours visible.",
+        title: "Chaque couche en quelques gestes",
+        body: "Pipi, caca ou mixte, noté au moment du change. Et le compte du jour est toujours visible.",
         cta: "Télécharger gratuit",
       },
     },
@@ -452,17 +452,17 @@ export const CTAS = {
     content: {
       "pt-BR": {
         title: "Dá para começar a usar o Buppi ainda na gestação",
-        body: "Cadastre a data prevista do parto e deixe tudo pronto. Quando o bebê chegar, sono, mamadas e fraldas ficam a um toque.",
+        body: "Cadastre a data prevista do parto e deixe tudo pronto. Quando o bebê chegar, sono, mamadas e fraldas ficam a poucos toques.",
         cta: "Baixar grátis",
       },
       en: {
         title: "You can start using Buppi while still pregnant",
-        body: "Add your due date and have everything ready. When the baby arrives, sleep, feeds and diapers are one tap away.",
+        body: "Add your due date and have everything ready. When the baby arrives, sleep, feeds and diapers are a few taps away.",
         cta: "Get Buppi free",
       },
       es: {
         title: "Puedes empezar a usar Buppi ya en el embarazo",
-        body: "Añade la fecha prevista de parto y déjalo todo listo. Cuando llegue el bebé, sueño, tomas y pañales quedan a un toque.",
+        body: "Añade la fecha prevista de parto y déjalo todo listo. Cuando llegue el bebé, sueño, tomas y pañales quedan a pocos toques.",
         cta: "Descargar gratis",
       },
       fr: {

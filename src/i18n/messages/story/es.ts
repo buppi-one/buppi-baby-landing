@@ -7,7 +7,7 @@ export const storyEs: StoryMessages = {
     titleBefore: "Nueve meses de espera, un año que vuela. Buppi ",
     titleHighlight: "se acuerda por ti",
     titleAfter: ".",
-    lead: "En el embarazo, el tamaño del bebé cada semana, el control prenatal y las contracciones. Después, tomas, siestas, vacunas y la primera risa. Lo registras con un toque, lo compartes con quien cuida contigo, y Buppi lo guarda todo en un solo lugar.",
+    lead: "En el embarazo, el tamaño del bebé cada semana, el control prenatal y las contracciones. Después, tomas, siestas, vacunas y la primera risa. Lo registras en pocos toques, lo compartes con quien cuida contigo, y Buppi lo guarda todo en un solo lugar.",
     notes: ["Gratis para siempre", "Sin anuncios", "Hecho en Brasil"],
     scrollHint: "↓ Desliza la página y usa la app con la familia de Helena, del embarazo a su primer cumpleaños",
     imageAlt: "Mamá, papá y la bebé Helena en el sofá, con fotos del primer año colgadas en la pared",
@@ -83,7 +83,7 @@ export const storyEs: StoryMessages = {
       ageSub: "los días se vuelven uno solo",
       title: "¿Cuál fue el último pecho? ¿Hace cuánto?",
       pain: "Dormiste tres horas a ratos. La cabeza ya no retiene nada, y todo lo que pregunta el pediatra empieza con “cuántas veces al día…”.",
-      lead: "Un toque y queda registrado. Buppi guarda el lado, la hora y la duración, y te lo muestra cuando lo necesitas.",
+      lead: "Pocos toques y queda registrado. Buppi guarda el lado, la hora y la duración, y te lo muestra cuando lo necesitas.",
       tryText: "Toca el + y registra una toma",
       sceneAlt: "Mamá dando el pecho a la recién nacida de madrugada, a la luz de la lámpara",
       guide: {
@@ -265,13 +265,13 @@ export const storyEs: StoryMessages = {
       ],
       tagSwitch: "Cambia de lado",
       done: "Toma guardada, con lado y duración. En la app es así, con una sola mano.",
-      doneQuick: "Registrado con un toque, ya en el diario con la hora correcta.",
+      doneQuick: "Registrado en pocos toques, ya en el diario con la hora correcta.",
       hintTimer: {
         b: "El cronómetro está corriendo.",
         t: "Toca Derecho para cambiar de lado: cada pecho guarda su tiempo. Después, Finalizar.",
       },
       hintQuick: {
-        b: "Listo, un toque.",
+        b: "Listo, en pocos toques.",
         t: "Ya está en el diario, con la hora correcta. Quien cuida contigo lo ve al instante.",
       },
       hintSaved: {
