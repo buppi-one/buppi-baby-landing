@@ -109,7 +109,7 @@ export const fr: Messages = {
   privacy: {
     badge: "🔒 CONFIDENTIALITÉ",
     title: "Politique de Confidentialité",
-    updated: "Dernière mise à jour : 26 novembre 2026",
+    updated: "Dernière mise à jour : 18 décembre 2026",
     intro:
       "Votre vie privée est importante pour nous. Cette Politique de Confidentialité explique comment Buppi Baby collecte, utilise et protège vos informations personnelles.",
     sections: [
@@ -138,6 +138,10 @@ export const fr: Messages = {
           {
             bold: "Données d'utilisation :",
             text: "Comment vous interagissez avec l'application",
+          },
+          {
+            bold: "D'où vient l'installation :",
+            text: "Quand vous créez un compte, Buppi enregistre de quelle boutique, de quel lien ou de quelle publicité vient l'installation de l'app, lorsque cette information existe. Sur iPhone, nous demandons à Apple, par l'intermédiaire de RevenueCat (le service qui gère les abonnements), si l'installation vient d'une publicité de l'App Store. Nous nous en servons pour savoir quelles publicités fonctionnent. Aucune donnée du bébé n'entre dans cette information. Pour arrêter les nouveaux envois, désactivez « Statistiques d'utilisation » dans Réglages > Confidentialité et données. Ce que nous conservons chez Buppi est supprimé quand vous supprimez votre compte",
           },
         ],
       },

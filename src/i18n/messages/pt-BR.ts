@@ -109,7 +109,7 @@ export const ptBR: Messages = {
   privacy: {
     badge: "🔒 PRIVACIDADE",
     title: "Política de Privacidade",
-    updated: "Última atualização: 26 de novembro de 2026",
+    updated: "Última atualização: 18 de dezembro de 2026",
     intro:
       "A sua privacidade é importante para nós. Esta Política de Privacidade explica como o Buppi Baby coleta, usa e protege suas informações pessoais.",
     sections: [
@@ -129,6 +129,10 @@ export const ptBR: Messages = {
           },
           { bold: "Dados da gestação:", text: "Data provável do parto e o que você registrar na gestação, como peso, pressão, glicose, sintomas, exames, consultas e fotos — inclusive informações de saúde da gestante" },
           { bold: "Dados de uso:", text: "Como você interage com o aplicativo" },
+          {
+            bold: "De onde veio a instalação:",
+            text: "Quando você cria uma conta, o Buppi guarda de qual loja, link ou anúncio veio a instalação do app, quando essa informação existe. No iPhone, perguntamos à Apple, por meio do RevenueCat (o serviço que cuida das assinaturas), se a instalação veio de um anúncio da App Store. Usamos isso para saber quais anúncios funcionam. Nenhum dado do bebê entra nessa informação. Para parar novos envios, desligue \"Estatísticas de uso\" em Configurações > Privacidade e dados. O que guardamos no Buppi é apagado quando você apaga a conta",
+          },
         ],
       },
       {

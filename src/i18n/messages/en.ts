@@ -109,7 +109,7 @@ export const en: Messages = {
   privacy: {
     badge: "🔒 PRIVACY",
     title: "Privacy Policy",
-    updated: "Last updated: November 26, 2026",
+    updated: "Last updated: December 18, 2026",
     intro:
       "Your privacy matters to us. This Privacy Policy explains how Buppi Baby collects, uses, and protects your personal information.",
     sections: [
@@ -129,6 +129,10 @@ export const en: Messages = {
           },
           { bold: "Pregnancy data:", text: "Due date and what you record during pregnancy, such as weight, blood pressure, glucose, symptoms, exams, appointments and photos — including health information about the pregnant person" },
           { bold: "Usage data:", text: "How you interact with the app" },
+          {
+            bold: "Where the install came from:",
+            text: "When you create an account, Buppi stores which store, link or ad the app install came from, when that information exists. On iPhone, we ask Apple, through RevenueCat (the service that handles subscriptions), whether the install came from an App Store ad. We use this to learn which ads work. No baby data is part of this information. To stop new submissions, turn off \"Usage statistics\" in Settings > Privacy and data. What we store at Buppi is deleted when you delete your account",
+          },
         ],
       },
       {
